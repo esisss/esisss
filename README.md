@@ -11,18 +11,6 @@ I focus on delivering **end-to-end features**, combining solid frontend architec
 - Deliver fullstack applications from idea → MVP → production
 - Write maintainable, testable code and collaborate through PRs
 
-### 🚀 Featured Project
-**Meal Tracker – Fullstack Web App**  
-A complete food & inventory management application.
-
-- Fullstack architecture with **Next.js**
-- Backend logic for meal planning, inventory, and consumption tracking
-- Database modeling, validations, and transactional updates
-- Deployed MVP with real-world business constraints
-
-🔗 Demo: https://mealtrack-app.vercel.app  
-🔗 Code: https://github.com/esisss/mealtrack-app
-
 ### 🛠 Tech Stack
 **Frontend:** React, Next.js, TypeScript, JavaScript, TailwindCSS  
 **Backend:** Node.js, APIs, Serverless  
